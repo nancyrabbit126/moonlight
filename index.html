@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b101d"><link rel="preload" as="image" href="portrait.webp" media="(orientation:portrait)"><title>他比月色更近 · 视觉小说</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:dark;--gold:#f0d5a2;--ink:#101625;--line:#e9d5b537}
+body{margin:0;background:#0b101d;color:#fff8ec;font:16px "Songti SC",STSong,SimSun,"Noto Serif CJK SC",serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;cursor:pointer;border:0;padding:10px;display:inline-flex;align-items:center;justify-content:center;gap:10px;letter-spacing:.08em;transition:.2s}
+button:hover{color:var(--gold);background:#ffffff11}button:disabled{opacity:.35}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}section,aside{position:fixed;inset:0}#home{background:linear-gradient(90deg,#060e20a8,transparent 64%),linear-gradient(0deg,#070a1666,transparent 28%),url(cover.webp) center 38%/cover}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:clamp(14px,3.6vh,44px) 4vw;position:absolute;inset:0 0 auto;z-index:2}
+.brand{display:flex;align-items:center;gap:13px;font-size:14px;letter-spacing:.32em}.brand svg{width:29px;height:29px;color:var(--gold)}
+#intro{position:absolute;left:7%;top:49%;transform:translateY(-50%);text-align:center;width:37%;text-shadow:0 3px 22px #081022}
+h1{font-weight:500;letter-spacing:.065em;font-size:5.45vw;white-space:nowrap;margin:0 0 1.5vh;line-height:1.35}
+.en{color:var(--gold);font:normal clamp(11px,1vw,18px) Georgia;letter-spacing:.36em;text-transform:uppercase}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);margin:4vh auto}
+.rule:after,.rule:before{content:"";width:21%;height:1px;background:linear-gradient(90deg,transparent,#eacb94)}.rule:after{transform:rotate(180deg)}
+#go{width:clamp(212px,19vw,330px);height:clamp(52px,6.8vh,70px);background:linear-gradient(105deg,#fff1d5,#e4c18d);color:#22212a;font-size:18px;letter-spacing:.22em;border-radius:50px;gap:20px;box-shadow:0 5px 28px #0b0e1a55}
+#go:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.links{display:flex;align-items:center;justify-content:center;gap:1vw;margin-top:2.4vh}.links i{height:15px;width:1px;background:#ffffff60}
+#reader{display:flex;flex-direction:column;background:var(--ink)}#stage{flex:1;position:relative;overflow:hidden;cursor:pointer;min-height:0}
+#fog{position:absolute;inset:-40px;filter:blur(32px) brightness(.5);background:center/cover}
+#art{position:absolute;width:100%;height:100%;object-fit:contain;mask-image:linear-gradient(90deg,transparent,black 15% 85%,transparent);left:50%;transform:translateX(-50%);max-width:calc((100dvh - 220px)*1.53)}
+#reader header{background:linear-gradient(#040916bf,transparent);padding:14px 3vw 34px;pointer-events:none}header button{pointer-events:auto}#reader header button{font-size:15px;text-shadow:0 2px 6px black}
+#panel{position:relative;min-height:220px;background:linear-gradient(120deg,#181f31,#0c1220);border-top:1px solid var(--line);padding:26px max(6vw,calc(50vw - 490px)) 12px;cursor:pointer}
+#copy{margin:0;white-space:pre-wrap;font-size:clamp(19px,1.52vw,25px);line-height:1.85;letter-spacing:.055em;min-height:5.55em;max-height:45dvh;overflow:auto}
+#controls{display:flex;align-items:center;gap:10px;color:#eadcc6;font-size:14px}#controls button{padding:9px 6px}
+input{flex:1;min-width:28px;accent-color:#ecd0a0;height:3px;cursor:pointer}#count{font:14px Georgia;color:var(--gold)}
+#reader.clear #panel,#reader.clear header{display:none}#reader.clear #art{max-width:none;mask-image:none}
+aside{z-index:5;background:#080f1fbd;backdrop-filter:blur(20px);display:grid;grid-template-rows:auto 1fr;padding:3vh max(5%,calc(50% - 520px))}
+aside nav{display:flex;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px}nav button:last-child{margin-left:auto}.chosen{color:var(--gold);box-shadow:inset 0 -1px}
+#list{overflow:auto;padding:16px 4px 60px;overscroll-behavior:contain}
+.ch{display:flex;width:100%;text-align:left;justify-content:start;gap:22px;border-bottom:1px solid var(--line);padding:18px 10px}
+.ch span{font:italic 20px Georgia;color:var(--gold);min-width:38px}.ch svg{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:14px;align-content:start}.grid button{padding:0;display:block}.grid img{width:100%;display:block;border-radius:5px}.grid button:hover{outline:1px solid var(--gold)}
+#light{z-index:8;background:#070b14f7;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px}#big{width:min(96vw,110dvh);max-height:77dvh;object-fit:contain}#light button{margin:0 6px}
+@media(max-aspect-ratio: 6/5){
+#home{background:linear-gradient(0deg,#0a1122 5%,#0c1529ed 27%,transparent 65%),url(cover.webp) 77% top/auto 74% no-repeat}
+#intro{width:100%;left:0;top:auto;bottom:6%;transform:none}h1{font-size:min(11vw,8vh)}.rule{margin:2.6vh auto}.en{font-size:11px}.links{gap:4vw}
+#art{mask-image:none;max-width:none}#panel{min-height:34dvh;padding:22px 6vw max(12px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between}
+#copy{font-size:18px;line-height:1.8;min-height:6em;margin-bottom:12px}#controls{gap:5px}#reader header{padding:12px 2vw 28px}#reader header button{font-size:14px;gap:5px;padding:10px 5px}
+.grid{grid-template-columns:repeat(2,1fr);gap:8px}.ch{font-size:15px;gap:8px}.ch span{min-width:30px}#controls button{font-size:13px;gap:2px}
+}
+@media(max-height:560px) and (orientation:landscape){#panel{min-height:0;padding:8px 5vw}#copy{font-size:16px;line-height:1.55;min-height:3.1em;max-height:25vh}#art{max-width:70vw}#reader header{padding:4px 1vw}#intro{top:54%}#go{height:42px}.links{margin:0}.rule{margin:2vh auto}}
+
+html,body{-webkit-text-size-adjust:100%;overscroll-behavior:none}
+section,aside{height:100dvh}
+#reader,#home,aside,#light{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+button,#stage,#panel,.grid img{touch-action:manipulation;-webkit-tap-highlight-color:rgba(0,0,0,0)!important}
+img{-webkit-user-drag:none}
+button:focus:not(:focus-visible){outline:none}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.grid img{aspect-ratio:1.52;object-fit:cover;background:#171d2a}
+@media(hover:none){button:hover{background:transparent;color:inherit}#go:hover{transform:none;filter:none}.grid button:hover{outline:none}button{transition:none}#reader button{min-height:44px}}
+@media(orientation:portrait){
+#home{background:linear-gradient(0deg,#0a1122 5%,#0c1529f2 27%,transparent 62%),url(portrait.webp) 61% top/max(100vw,67dvh) auto no-repeat}
+#intro{bottom:max(4%,env(safe-area-inset-bottom))}
+#reader header,header{padding-top:max(10px,env(safe-area-inset-top))}
+#panel{height:38dvh;min-height:0;padding:14px 5vw max(8px,env(safe-area-inset-bottom))}
+#copy{flex:1;min-height:0;line-height:1.65;font-size:clamp(16px,4.65vw,22px);margin-bottom:3px;overscroll-behavior:contain}
+#art{object-fit:contain}#fog{filter:blur(22px) brightness(.45)}
+#controls{gap:3px}#controls button{padding:6px 4px}#count{white-space:nowrap;font-size:13px}
+#chapter{font-size:clamp(12px,3.6vw,16px)}
+}
+aside{padding-top:max(3vh,env(safe-area-inset-top));padding-bottom:max(3vh,env(safe-area-inset-bottom))}
+@media(orientation:landscape) and (max-height:560px){
+#reader:not(.clear){flex-direction:row;padding:0 max(8px,env(safe-area-inset-right)) 0 max(8px,env(safe-area-inset-left))}
+#panel{width:46%;display:flex;flex-direction:column;justify-content:center;padding:48px 2vw max(6px,env(safe-area-inset-bottom))}
+#copy{min-height:0;max-height:none;flex:1;margin:0}
+#reader header{padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left))}
+#art{mask-image:none}#controls{gap:2px}#controls button{padding:4px;font-size:13px}#count{font-size:12px}
+}
+</style>
+<section id="home"><header><div class="brand"><b data-i="moon"></b>视觉小说</div><button data-i="full" onclick="full()" aria-label="全屏"></button></header>
+<div id="intro"><h1>他比月色更近</h1><div class="en">Closer Than Moonlight</div><div class="rule">✦</div>
+<button id="go" onclick="read(pos)"><span id="begin">开始阅读</span><b data-i="right"></b></button>
+<div class="links"><button onclick="menu(0)" data-i="book">章节目录</button><i></i><button onclick="menu(1)" data-i="pic">画廊</button></div></div></section>
+<section id="reader" hidden><header><button onclick="back()" data-i="home" aria-label="封面"></button><button id="chapter" onclick="menu(0)"></button><button onclick="hide()" data-i="eye" aria-label="隐藏文字"></button></header>
+<div id="stage"><div id="fog"></div><img id="art" alt="剧情插画"></div>
+<div id="panel"><p id="copy"></p><div id="controls"><button id="prev" onclick="move(-1)" data-i="left">上页</button><input type="range" min="0" id="bar" aria-label="阅读进度" onchange="read(+this.value)"><span id="count"></span><button onclick="font()" aria-label="调整字号">Aa</button><button id="next" onclick="move(1)">下页 ›</button></div></div></section>
+<aside id="menuBox" hidden><nav><button id="cat" onclick="menu(0)">章节目录</button><button id="gal" onclick="menu(1)">画廊</button><button data-i="close" onclick="menuBox.hidden=true" aria-label="关闭"></button></nav><div id="list"></div></aside>
+<section id="light" hidden><img id="big" alt="画廊插画" onclick="light.hidden=true"><div><button onclick="show(g-1)" data-i="left" aria-label="前一张"></button><button onclick="jump()" id="locate">回到剧情</button><button onclick="show(g+1)" data-i="right" aria-label="后一张"></button><button onclick="light.hidden=true" data-i="close" aria-label="关闭"></button></div></section>
+<script src="book.js"></script><script src="app.js"></script></html>
